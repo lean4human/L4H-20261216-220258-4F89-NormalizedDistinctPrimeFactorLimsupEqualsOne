@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-220258-4F89-NormalizedDistinctPrimeFactorLimsupEqualsOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bf5190c266cc19d3ad8b79139a6a38a73a53ec9bb83f8aef9c5c97783c872655",
+      "source": {
+        "revision": "43a8e4ecf3083ff013748164321af64fd0cef770",
+        "path": "README.md",
+        "sha256": "b75be90c738561b5f8e22ca5aee09662f2685300bc87a02d223b91b15a58dbc4",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 429, display immediately after “One could conjecture that for every k”, with the sum from zero through the upper index.",
+        "prior_credit": "Erdős and Selfridge proposed the block conjecture. On the same page they record the classical one-term limit as a consequence of the prime number theorem.\n\n埃尔德什与塞尔弗里奇提出了连续整数段的猜想。同页记载了由素数定理推出的经典单项极限。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the normalized upper limit equal to one for every positive block length $k$?\n\n$$\\limsup_{n\\to\\infty}\\left(\\sum_{i=0}^{k-1}\\omega(n+i)\\right)\\frac{\\log\\log n}{\\log n}=1.$$\n\nThis uses $k$ for the block length. The paper writes the last offset as its upper summation index.",
+          "title": "The normalized upper limit of prime-factor counts in consecutive integers (Erdős Problem 890)",
+          "value": "Asks whether a block of any fixed length has the same maximal-order constant for distinct prime divisors as a single integer."
+        },
+        "zh": {
+          "statement": "对每个正整数块长 $k$，归一化后的上极限是否等于一？\n\n$$\\limsup_{n\\to\\infty}\\left(\\sum_{i=0}^{k-1}\\omega(n+i)\\right)\\frac{\\log\\log n}{\\log n}=1.$$\n\n这里的 $k$ 指块长。原刊把最后一个偏移量写作求和的上标。",
+          "title": "连续整数的素因子数之和的归一化上极限（Erdős 第 890 题）",
+          "value": "检验任意固定块长的不同素因子数之和是否仍有与单个整数相同的最大阶常数。"
+        }
+      }
+    }
+  }
 }
